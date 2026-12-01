@@ -1,0 +1,65 @@
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+body {
+  color: #172554;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #0d9488;
+  outline-offset: 3px;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.members-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.members-table th,
+.members-table td {
+  padding: 16px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.members-table thead th {
+  background: #f8fafc;
+  color: #475569;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.members-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.members-table tbody th {
+  text-align: left;
+}
+
+@media (max-width: 640px) {
+  .dashboard-content {
+    padding: 16px;
+  }
+}
